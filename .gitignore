@@ -1,0 +1,9 @@
+# Vendor directory for Composer dependencies
+/vendor/
+
+# Environment files - sensitive info (database credentials, keys)
+.env
+
+# Executables/Tools
+mcconsole
+composer.phar
